@@ -11,7 +11,6 @@ is meant to work on macOS too, but it has not been tried there yet.
 
 ## What it is not
 
-- **Not a Stream Deck setup.** Nothing here talks to a Stream Deck or any other controller.
 - **No hardware routing.** It does not touch your audio device, inputs, outputs or sample rate.
 - **No routing template.** It does not create sends, buses or FX chains. The one template it ships is a plain
   32-track starter, used only if you pick it (see below); your default new-project template is not changed.
