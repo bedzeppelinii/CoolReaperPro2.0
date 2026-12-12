@@ -1,6 +1,5 @@
 # CoolReaperPro2.0
 
-*Licensed to Peter Quistgard*
 
 A Cool Edit Pro 2.1 look for REAPER 7: two themes, one for **Multitrack View** and one for **Edit View**, plus the
 small scripts that switch between them and bring back a few Cool Edit habits (zero-crossing selection edges, Esc to
